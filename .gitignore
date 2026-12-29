@@ -1,0 +1,29 @@
+# Arquivos locais do Terraform e entradas específicas do ambiente
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.plan
+tfplan
+*.tfvars
+*.tfvars.json
+*.tfbackend
+.terraformrc
+terraform.rc
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+crash.log
+crash.*.log
+
+# Credenciais, logs e arquivos locais
+.aws/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.log
+.DS_Store
+Thumbs.db
